@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Colorful Aesthetic Moodboard</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Reset and base */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #f9f5ff 0%, #fefefe 100%);
+      font-family: 'Poppins', sans-serif;
+      color: #2a2a2a;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 50px 20px 30px;
+      text-align: center;
+      background: #6a11cb; /* purple */
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      color: white;
+      box-shadow: 0 4px 10px rgb(101 66 255 / 0.3);
+      letter-spacing: 2px;
+      user-select: none;
+    }
+
+    header h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 3rem;
+      margin: 0;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.15);
+    }
+
+    .grid {
+      max-width: 1200px;
+      margin: 40px auto;
+      column-count: 4;
+      column-gap: 1.2rem;
+      padding: 0 10px;
+    }
+
+    @media (max-width: 1100px) {
+      .grid {
+        column-count: 3;
+      }
+    }
+    @media (max-width: 750px) {
+      .grid {
+        column-count: 2;
+      }
+    }
+    @media (max-width: 480px) {
+      .grid {
+        column-count: 1;
+      }
+    }
+
+    .card {
+      background: white;
+      margin-bottom: 1.2rem;
+      display: inline-block;
+      width: 100%;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 15px rgb(0 0 0 / 0.1);
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 30px rgb(0 0 0 / 0.15);
+      z-index: 5;
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+      transition: transform 0.4s ease;
+      border-bottom: 1px solid #eee;
+    }
+
+    .card:hover img {
+      transform: scale(1.05);
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(180deg, rgba(106,17,203,0.5), rgba(37,117,252,0.7));
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      border-radius: 15px;
+    }
+
+    .card:hover .overlay {
+      opacity: 1;
+    }
+
+    .content {
+      padding: 15px 20px 25px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .content h2 {
+      margin: 0 0 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #3a1cbd;
+    }
+
+    .content p {
+      margin: 0;
+      font-weight: 300;
+      color: #555;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌈 Colorful Aesthetic Moodboard</h1>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Lavender Field" />
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Lavender Dreams</h2>
+        <p>A sea of purple blooms in soft sunset light.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=400&q=80" alt="Colorful Books" />
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Vibrant Reads</h2>
+        <p>Stack of colorful books to brighten your day.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="Coffee and Laptop" />
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Morning Hustle</h2>
+        <p>Fresh coffee paired with productivity vibes.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1468071174046-657d9d351a40?auto=format&fit=crop&w=400&q=80" alt="Ocean Waves" />
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Ocean Calm</h2>
+        <p>Waves crashing softly under a pastel sky.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=400&q=80" alt="Sunset Mountains" />
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Mountain Glow</h2>
+        <p>Sunset paints mountains in fiery shades.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517816428104-7b5b72c5bb0b?auto=format&fit=crop&w=400&q=80" alt="Pastel Interior" />
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Cozy Corners</h2>
+        <p>Soft pastel interiors that invite relaxation.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Floral Arrangement" />
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Fresh Florals</h2>
+        <p>Bright and beautiful blooms for every season.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1501877008226-4a6a46f3839d?auto=format&fit=crop&w=400&q=80" alt="Sunlight Through Window" />
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Sunlit Mornings</h2>
+        <p>Golden rays spilling into cozy rooms.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
